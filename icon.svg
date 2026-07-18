@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#001F3F" />
+      <stop offset="50%" stop-color="#0074D9" />
+      <stop offset="100%" stop-color="#7FDBFF" />
+    </linearGradient>
+    <linearGradient id="cap-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7FDBFF" />
+      <stop offset="100%" stop-color="#0074D9" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="110" fill="url(#bg-grad)" />
+  
+  <!-- Stylized Capacitor Circuit Symbol + Mobile device integration -->
+  <g stroke="#ffffff" stroke-width="16" stroke-linecap="round" fill="none">
+    <!-- Outer phone frame -->
+    <rect x="136" y="96" width="240" height="320" rx="30" stroke-width="16" />
+    <!-- Home button & Speaker -->
+    <circle cx="256" cy="376" r="10" fill="#ffffff" />
+    <line x1="226" y1="126" x2="286" y2="126" stroke-width="8" />
+  </g>
+  
+  <!-- Capacitor symbol in the center -->
+  <g transform="translate(196, 176)">
+    <!-- Plate 1 (Straight line) -->
+    <line x1="0" y1="40" x2="120" y2="40" stroke="url(#cap-grad)" stroke-width="24" stroke-linecap="round" />
+    <!-- Connecting lead 1 -->
+    <line x1="60" y1="40" x2="60" y2="0" stroke="#ffffff" stroke-width="16" />
+    
+    <!-- Plate 2 (Curved or straight line - capacitor symbol) -->
+    <line x1="0" y1="80" x2="120" y2="80" stroke="url(#cap-grad)" stroke-width="24" stroke-linecap="round" />
+    <!-- Connecting lead 2 -->
+    <line x1="60" y1="80" x2="60" y2="120" stroke="#ffffff" stroke-width="16" />
+    
+    <!-- Spark / Energy particles (modern runtime) -->
+    <circle cx="-10" cy="60" r="10" fill="#7FDBFF" />
+    <circle cx="130" cy="60" r="10" fill="#7FDBFF" />
+  </g>
+</svg>

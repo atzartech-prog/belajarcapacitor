@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Capacitor Academy - Modern Native Mobile Runtime</title>
+  
+  <!-- Styling -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- App Header -->
+  <header class="app-header">
+    <div class="header-container">
+      <div class="brand">
+        <div class="logo-container">
+          <svg viewBox="0 0 512 512" class="header-logo">
+            <use href="icon.svg#bg-grad"></use>
+            <g stroke="#ffffff" stroke-width="24" stroke-linecap="round" fill="none" transform="scale(0.6) translate(180, 180)">
+              <rect x="0" y="0" width="160" height="240" rx="20" />
+            </g>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <h1>Capacitor Academy</h1>
+          <span class="tagline">Mobile Runtime Modern untuk Web App</span>
+        </div>
+      </div>
+      
+      <div class="header-actions">
+        <div id="status-badge" class="status-badge">
+          <span class="pulse-dot"></span>
+          <span>Capacitor CLI v6.0</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Layout -->
+  <div class="main-container">
+    <!-- Sidebar Menu -->
+    <aside class="sidebar">
+      <nav class="nav-menu">
+        <a href="#belajar" class="nav-item active" data-tab="belajar">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg>
+          <span>Dasar Capacitor</span>
+        </a>
+        <a href="#cli" class="nav-item" data-tab="cli">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 17 10 11 4 5"></polyline><line x1="12" y1="19" x2="20" y2="19"></line></svg>
+          <span>Alur Kerja CLI</span>
+        </a>
+        <a href="#config" class="nav-item" data-tab="config">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg>
+          <span>Config Maker</span>
+        </a>
+        <a href="#apis" class="nav-item" data-tab="apis">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path><polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline><line x1="12" y1="22.08" x2="12" y2="12"></line></svg>
+          <span>Modern API Plugins</span>
+        </a>
+        <a href="#kuis" class="nav-item" data-tab="kuis">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path><line x1="12" y1="17" x2="12.01" y2="17"></line><circle cx="12" cy="12" r="10"></circle></svg>
+          <span>Kuis Capacitor</span>
+        </a>
+        <a href="#audit" class="nav-item" data-tab="audit">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="16" x2="12" y2="12"></line><line x1="12" y1="8" x2="12.01" y2="8"></line></svg>
+          <span>Capacitor Audit</span>
+        </a>
+      </nav>
+
+      <!-- Progress Panel -->
+      <div class="progress-panel">
+        <div class="progress-header">
+          <span>Progres Belajar</span>
+          <span id="overall-progress-pct">0%</span>
+        </div>
+        <div class="progress-bar-bg">
+          <div id="overall-progress-bar" class="progress-bar" style="width: 0%"></div>
+        </div>
+        <div class="badges-row" id="sidebar-badges">
+          <!-- Dynamic badges -->
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="content-area">
+
+      <!-- TAB 1: DASAR CAPACITOR -->
+      <section id="tab-belajar" class="tab-content active">
+        <div class="section-header">
+          <h2>Mengenal Capacitor</h2>
+          <p>Pelajari runtime modern lintas platform untuk membungkus web app reguler Anda menjadi aplikasi Android native berkinerja tinggi.</p>
+        </div>
+
+        <div class="grid-2">
+          <div class="card card-hero">
+            <h3>Apa itu Capacitor?</h3>
+            <p><strong>Capacitor</strong> adalah runtime native modern yang diciptakan oleh tim <strong>Ionic</strong>. Ia bertindak sebagai alternatif modern dari Apache Cordova untuk menjembatani aplikasi web standar (HTML, CSS, JS) menuju aplikasi native Android, iOS, dan Web.</p>
+            <p>Berbeda dengan Cordova yang mengelola native build tersembunyi, Capacitor memperlakukan folder proyek native Android (<code>android/</code>) dan iOS (<code>ios/</code>) sebagai <strong>first-class citizen</strong>. Artinya, Anda bebas mengedit proyek native tersebut langsung di Android Studio atau Xcode.</p>
+            <div class="note-box">
+              "Dengan Capacitor, kode web tetap berjalan di WebView native, namun Anda mendapatkan alur build modern menggunakan paket npm standar, ES6 module, dan API berbasis async/await."
+            </div>
+          </div>
+
+          <div class="card">
+            <h3>Cordova vs Capacitor</h3>
+            <table class="compare-table">
+              <thead>
+                <tr>
+                  <th>Fitur</th>
+                  <th>Cordova ❌</th>
+                  <th>Capacitor ⚡</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Proyek Native</strong></td>
+                  <td>Dibuat & ditimpa otomatis</td>
+                  <td>Dianggap source code utama</td>
+                </tr>
+                <tr>
+                  <td><strong>Konfigurasi</strong></td>
+                  <td><code>config.xml</code></td>
+                  <td><code>capacitor.config.json / ts</code></td>
+                </tr>
+                <tr>
+                  <td><strong>API Plugin</strong></td>
+                  <td>Callbacks & Event Listeners</td>
+                  <td>ES6 Imports / Promises (Async/Await)</td>
+                </tr>
+                <tr>
+                  <td><strong>Manajemen Dependensi</strong></td>
+                  <td>XML Cordova Registry</td>
+                  <td>NPM Package Manager biasa</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="section-title">
+          <h3>Komponen Utama & Berkas Proyek</h3>
+        </div>
+
+        <div class="grid-3">
+          <div class="card card-clickable" onclick="showCapDetail('config')">
+            <div class="card-badge">Utama</div>
+            <div class="card-icon text-blue">⚙️ capacitor.config.json</div>
+            <h4>Konfigurasi Utama</h4>
+            <p>Berkas JSON untuk mendefinisikan App ID, App Name, direktori build web, dan pengaturan plugin Capacitor.</p>
+            <span class="learn-more">Detail Konfigurasi &rarr;</span>
+          </div>
+
+          <div class="card card-clickable" onclick="showCapDetail('android')">
+            <div class="card-badge">Native</div>
+            <div class="card-icon text-cyan">📂 android/</div>
+            <h4>Direktori Proyek Android</h4>
+            <p>Proyek Android Gradle asli. Dikontrol secara permanen oleh pengembang, bukan digenerasi ulang setiap kali kompilasi.</p>
+            <span class="learn-more">Detail Android &rarr;</span>
+          </div>
+
+          <div class="card card-clickable" onclick="showCapDetail('sync')">
+            <div class="card-badge">Alur Kerja</div>
+            <div class="card-icon text-blue-dark">🔄 Sync & Copy</div>
+            <h4>Singkronisasi Aset</h4>
+            <p>Proses penyalinan aset web (JS/CSS) dan sinkronisasi plugin NPM baru ke dalam struktur proyek native Android/iOS.</p>
+            <span class="learn-more">Detail Sinkronisasi &rarr;</span>
+          </div>
+        </div>
+
+        <!-- Detail Modal -->
+        <div id="detail-modal" class="modal">
+          <div class="modal-content">
+            <span class="modal-close" onclick="closeModal()">&times;</span>
+            <div id="modal-body-content">
+              <!-- Dynamically populated -->
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB 2: ALUR KERJA CLI SIMULATOR -->
+      <section id="tab-cli" class="tab-content">
+        <div class="section-header">
+          <h2>Simulator Alur Kerja CLI Capacitor</h2>
+          <p>Pelajari dan jalankan visualisasi alur kompilasi aplikasi web menjadi APK menggunakan tool CLI Capacitor secara terstruktur.</p>
+        </div>
+
+        <div class="grid-2-1">
+          <div class="card">
+            <h3>Langkah Pengerjaan CLI</h3>
+            <p>Eksekusi rangkaian instruksi build berikut dan perhatikan respon status konsol terminal di sebelah kanan.</p>
+            
+            <div class="steps-flow">
+              <div class="step-card" id="step-install">
+                <div class="step-num">1</div>
+                <div class="step-details">
+                  <h4>Instal Dependensi Capacitor</h4>
+                  <p>Memasang library core dan CLI Capacitor di proyek web Anda.</p>
+                </div>
+                <button class="btn btn-sm btn-outline" id="btn-cli-install">Jalankan</button>
+              </div>
+
+              <div class="step-card" id="step-init">
+                <div class="step-num">2</div>
+                <div class="step-details">
+                  <h4>Inisialisasi Konfigurasi</h4>
+                  <p>Membuat file <code>capacitor.config.json</code> untuk proyek.</p>
+                </div>
+                <button class="btn btn-sm btn-outline" id="btn-cli-init" disabled>Jalankan</button>
+              </div>
+
+              <div class="step-card" id="step-add">
+                <div class="step-num">3</div>
+                <div class="step-details">
+                  <h4>Menambah Platform Android</h4>
+                  <p>Memasang modul Android Capacitor dan membuat folder <code>android/</code>.</p>
+                </div>
+                <button class="btn btn-sm btn-outline" id="btn-cli-add" disabled>Jalankan</button>
+              </div>
+
+              <div class="step-card" id="step-copy">
+                <div class="step-num">4</div>
+                <div class="step-details">
+                  <h4>Salin Aset Web (npx cap copy)</h4>
+                  <p>Menyalin hasil kompilasi folder web (HTML/JS/CSS) ke folder aset Android.</p>
+                </div>
+                <button class="btn btn-sm btn-outline" id="btn-cli-copy" disabled>Jalankan</button>
+              </div>
+
+              <div class="step-card" id="step-open">
+                <div class="step-num">5</div>
+                <div class="step-details">
+                  <h4>Buka Android Studio (npx cap open)</h4>
+                  <p>Membuka folder native <code>android/</code> di Android Studio untuk build & run APK.</p>
+                </div>
+                <button class="btn btn-sm btn-outline" id="btn-cli-open" disabled>Jalankan</button>
+              </div>
+            </div>
+            
+            <div style="margin-top: 20px;">
+              <button class="btn btn-outline" id="btn-cli-reset">Reset Langkah</button>
+            </div>
+          </div>
+
+          <div class="card card-dark flex-col">
+            <div class="console-header">
+              <span>Terminal Emulator</span>
+              <span class="console-indicator">npx capacitor</span>
+            </div>
+            <div id="cli-console" class="console-body">
+              <div class="console-line system">[Sistem] Siap melakukan simulasi Capacitor CLI. Jalankan langkah 1.</div>
+            </div>
+            <button class="btn btn-sm btn-outline align-self-end" id="btn-clear-cli" style="margin-top: 10px;">Hapus Log</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB 3: CONFIG MAKER -->
+      <section id="tab-config" class="tab-content">
+        <div class="section-header">
+          <h2>Capacitor Configuration Maker</h2>
+          <p>Ubah input di bawah untuk menghasilkan berkas konfigurasi <code>capacitor.config.json</code> atau <code>capacitor.config.ts</code> secara dinamis.</p>
+        </div>
+
+        <div class="grid-1-1">
+          <div class="card">
+            <h3>Konfigurasi JSON Capacitor</h3>
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="c-id">App ID (ID Paket Android)</label>
+                <input type="text" id="c-id" value="com.atzartech.capacitorapp" placeholder="Contoh: com.nama.app">
+                <small>Pengenal unik aplikasi (bundle ID) untuk platform OS Android/iOS.</small>
+              </div>
+
+              <div class="form-group">
+                <label for="c-name">App Name (Nama Aplikasi)</label>
+                <input type="text" id="c-name" value="Belajar Capacitor" placeholder="Contoh: Dompetku">
+              </div>
+
+              <div class="form-group">
+                <label for="c-webdir">Web Asset Directory (webDir)</label>
+                <input type="text" id="c-webdir" value="www" placeholder="Contoh: www, dist, build">
+                <small>Folder tempat berkas HTML/CSS/JS hasil build web Anda berada.</small>
+              </div>
+
+              <div class="form-group">
+                <label for="c-bundled">Bundled Web Runtime</label>
+                <select id="c-bundled">
+                  <option value="false" selected>false (Gunakan bundle compiler ES6)</option>
+                  <option value="true">true (Injeksi runtime lokal di WebView)</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="c-livereload">Live Reload Server URL (Opsional)</label>
+                <input type="text" id="c-livereload" value="" placeholder="Contoh: http://192.168.1.100:3000">
+                <small>Isi IP lokal saat tahap development agar aplikasi di HP ter-update otomatis setiap kali kode web disimpan!</small>
+              </div>
+            </div>
+          </div>
+
+          <div class="card flex-col">
+            <div class="code-header">
+              <span>Preview capacitor.config.json</span>
+              <button class="btn btn-sm btn-outline" id="btn-copy-config">Salin JSON</button>
+            </div>
+            <pre class="code-block flex-grow"><code id="config-json-code"></code></pre>
+            
+            <div class="note-box" style="margin-top: 15px;">
+              💡 <strong>Tips:</strong> Letakkan file <code>capacitor.config.json</code> di folder root utama proyek web Anda (satu tingkat dengan <code>package.json</code>).
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB 4: MODERN API PLUGINS -->
+      <section id="tab-apis" class="tab-content">
+        <div class="section-header">
+          <h2>Modern Capacitor API Plugins</h2>
+          <p>Capacitor menggunakan module ES6 dan Promises/Async-Await. Bandingkan perbedaannya dengan Cordova yang masih memakai callbacks.</p>
+        </div>
+
+        <div class="grid-2-1">
+          <!-- Plugin list -->
+          <div class="plugins-grid">
+            <div class="card card-clickable plugin-card active" onclick="selectCapPlugin('camera')">
+              <div class="plugin-badge">Kamera</div>
+              <h4>@capacitor/camera</h4>
+              <p>Mengambil gambar, merekam video menggunakan kamera HP, atau membuka galeri album.</p>
+            </div>
+
+            <div class="card card-clickable plugin-card" onclick="selectCapPlugin('geolocation')">
+              <div class="plugin-badge">Lokasi GPS</div>
+              <h4>@capacitor/geolocation</h4>
+              <p>Mengakses data posisi geografis latitude & longitude dengan presisi tinggi.</p>
+            </div>
+
+            <div class="card card-clickable plugin-card" onclick="selectCapPlugin('share')">
+              <div class="plugin-badge">Berbagi (Share)</div>
+              <h4>@capacitor/share</h4>
+              <p>Membuka dialog share native Android untuk membagikan tautan, teks, atau gambar.</p>
+            </div>
+
+            <div class="card card-clickable plugin-card" onclick="selectCapPlugin('toast')">
+              <div class="plugin-badge">Notifikasi Ringkas</div>
+              <h4>@capacitor/toast</h4>
+              <p>Memunculkan notifikasi melayang (Toast) native di bagian bawah layar Android.</p>
+            </div>
+
+            <div class="card card-clickable plugin-card" onclick="selectCapPlugin('device')">
+              <div class="plugin-badge">Spesifikasi HP</div>
+              <h4>@capacitor/device</h4>
+              <p>Mendeteksi tingkat persentase baterai, model hardware, status jaringan, dsb.</p>
+            </div>
+          </div>
+
+          <!-- Plugin detail visualizer -->
+          <div class="card flex-col">
+            <div id="plugin-details-container">
+              <!-- Dynamically populated -->
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB 5: KUIS CAPACITOR -->
+      <section id="tab-kuis" class="tab-content">
+        <div class="section-header">
+          <h2>Kuis Pemahaman Capacitor</h2>
+          <p>Uji sejauh mana Anda memahami arsitektur Capacitor, file konfigurasi, dan alur sinkronisasi CLI dibanding Cordova.</p>
+        </div>
+
+        <div class="grid-2-1">
+          <div class="card" id="quiz-container">
+            <div id="quiz-start-screen">
+              <div class="quiz-intro-icon">⚡</div>
+              <h3>Capacitor Runtime Challenge</h3>
+              <p>Kuis ini terdiri dari 6 pertanyaan pilihan ganda untuk menguji keahlian Anda menggunakan Capacitor runtime.</p>
+              <button class="btn btn-primary" onclick="startQuiz()">Mulai Kuis Sekarang</button>
+              
+              <div class="high-score-box" id="high-score-display">
+                Skor Tertinggi Anda: <strong id="high-score-val">0</strong>
+              </div>
+            </div>
+
+            <div id="quiz-play-screen" style="display: none;">
+              <div class="quiz-header">
+                <span class="quiz-progress">Pertanyaan <span id="quiz-current-num">1</span> dari <span id="quiz-total-num">6</span></span>
+                <div class="quiz-timer" id="quiz-timer">Sisa: 30s</div>
+              </div>
+              
+              <div class="progress-bar-bg mini">
+                <div id="quiz-progress-bar" class="progress-bar" style="width: 0%"></div>
+              </div>
+              
+              <h3 id="quiz-question-text" class="quiz-question">Pertanyaan kuis akan muncul di sini?</h3>
+              
+              <div class="quiz-options" id="quiz-options-container">
+                <!-- Dynamic options -->
+              </div>
+            </div>
+
+            <div id="quiz-result-screen" style="display: none;">
+              <div class="quiz-result-icon" id="quiz-result-icon">🎉</div>
+              <h3 id="quiz-result-title">Kuis Selesai!</h3>
+              <div class="score-display">
+                <span class="score-num" id="quiz-score-num">0</span>
+                <span class="score-label">Skor Akhir</span>
+              </div>
+              <p id="quiz-result-message">Selamat! Anda menyelesaikan kuis Capacitor.</p>
+              
+              <div class="badge-unlock-notification" id="badge-unlocked-alert" style="display: none;">
+                <div class="badge-icon" id="unlocked-badge-icon">🏅</div>
+                <div class="badge-info">
+                  <h4>Lencana Baru Terbuka!</h4>
+                  <p id="unlocked-badge-name">Capacitor Pioneer</p>
+                </div>
+              </div>
+              
+              <div style="display: flex; gap: 10px; justify-content: center; margin-top: 20px;">
+                <button class="btn btn-primary" onclick="startQuiz()">Ulangi Kuis</button>
+                <button class="btn btn-outline" onclick="resetQuizProgress()">Reset Skor</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Badges panel -->
+          <div class="card flex-col">
+            <h3>Lencana Kehormatan Anda</h3>
+            <p class="text-muted">Jawab pertanyaan dengan tepat untuk membuka seluruh lencana Capacitor.</p>
+            
+            <div class="badges-list">
+              <div class="badge-item locked" id="badge-novice">
+                <div class="badge-visual">🌱</div>
+                <div class="badge-details">
+                  <h4>Capacitor Pioneer</h4>
+                  <p>Mulai kuis pertama kali.</p>
+                </div>
+              </div>
+              <div class="badge-item locked" id="badge-expert">
+                <div class="badge-visual">⚡</div>
+                <div class="badge-details">
+                  <h4>Config Maestro</h4>
+                  <p>Skor kuis mencapai &ge; 80%.</p>
+                </div>
+              </div>
+              <div class="badge-item locked" id="badge-guru">
+                <div class="badge-visual">🧙‍♂️</div>
+                <div class="badge-details">
+                  <h4>Runtime Expert</h4>
+                  <p>Raih nilai sempurna 100% pada kuis Capacitor.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB 6: LIGHTHOUSE AUDIT -->
+      <section id="tab-audit" class="tab-content">
+        <div class="section-header">
+          <h2>Lighthouse Capacitor Readiness Audit</h2>
+          <p>Uji kelayakan proyek web Anda untuk dinilai kesiapannya sebelum dikompilasi menggunakan Capacitor CLI.</p>
+        </div>
+
+        <div class="card text-center" id="audit-initial">
+          <div class="audit-icon-start">🚀</div>
+          <h3>Uji Kesiapan Proyek Capacitor</h3>
+          <p>Mengevaluasi file konfigurasi `capacitor.config.json`, kesiapan direktori output web assets, versi node, dan integrasi ES6 Promise.</p>
+          <button class="btn btn-primary btn-lg" id="btn-run-audit">Mulai Audit Proyek</button>
+        </div>
+
+        <div class="card" id="audit-running" style="display: none;">
+          <div class="loading-ring-container">
+            <div class="loading-ring"></div>
+            <div class="loading-text">Memeriksa dependensi web...</div>
+          </div>
+          <p class="text-center text-muted">Mengevaluasi capacitor.config.json, direktori target build, integrasi NPM, dan syntax JavaScript modern...</p>
+        </div>
+
+        <div class="card" id="audit-results" style="display: none;">
+          <div class="audit-results-header">
+            <h3>Hasil Evaluasi Proyek Capacitor</h3>
+            <button class="btn btn-sm btn-outline" id="btn-re-audit">Ulangi Audit</button>
+          </div>
+
+          <div class="audit-score-summary">
+            <div class="score-circle-container">
+              <svg viewBox="0 0 36 36" class="circular-chart blue">
+                <path class="circle-bg" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+                <path id="audit-score-path" class="circle" stroke-dasharray="0, 100" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+                <text x="18" y="20.35" class="percentage" id="audit-score-text">0</text>
+              </svg>
+              <span class="score-title">Skor Kesiapan</span>
+            </div>
+            <div class="score-verdict">
+              <h4 id="verdict-title">Siap Rilis!</h4>
+              <p id="verdict-desc">Aplikasi web Anda siap dibungkus menggunakan Capacitor CLI.</p>
+            </div>
+          </div>
+
+          <div class="audit-details-list">
+            <div class="audit-item" id="audit-config">
+              <span class="audit-status-icon">✅</span>
+              <div class="audit-item-info">
+                <h4>capacitor.config.json Terdeteksi Valid</h4>
+                <p>Konfigurasi JSON ditemukan di folder root, menyertakan App ID, App Name, dan penanda direktori aset web.</p>
+              </div>
+            </div>
+            <div class="audit-item" id="audit-webdir">
+              <span class="audit-status-icon">✅</span>
+              <div class="audit-item-info">
+                <h4>Direktori webDir Hasil Compile Tersedia</h4>
+                <p>Folder penampung aset web statis (misal <code>www/</code> atau <code>dist/</code>) ditemukan untuk disinkronkan ke native folder.</p>
+              </div>
+            </div>
+            <div class="audit-item" id="audit-npm">
+              <span class="audit-status-icon">✅</span>
+              <div class="audit-item-info">
+                <h4>Mendukung Manajemen Dependensi NPM</h4>
+                <p>Proyek menggunakan file package.json modern, memudahkan instalasi plugin resmi Capacitor via `npm install`.</p>
+              </div>
+            </div>
+            <div class="audit-item" id="audit-es6">
+              <span class="audit-status-icon">✅</span>
+              <div class="audit-item-info">
+                <h4>Mendukung Skrip Moderen ES6 & Async/Await</h4>
+                <p>Struktur JavaScript menggunakan modul Promise/Async-Await, kompatibel dengan library Capacitor Core resmi.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <!-- Footer -->
+  <footer class="app-footer">
+    <div class="footer-content">
+      <p>&copy; 2026 Capacitor Academy. Dibuat dengan &hearts; untuk pembelajaran modern native mobile runtime.</p>
+      <div class="footer-links">
+        <a href="#belajar" onclick="navigateToTab('belajar')">Dasar</a>
+        <a href="#cli" onclick="navigateToTab('cli')">CLI</a>
+        <a href="#config" onclick="navigateToTab('config')">Config</a>
+        <a href="#apis" onclick="navigateToTab('apis')">Plugin</a>
+        <a href="#kuis" onclick="navigateToTab('kuis')">Kuis</a>
+        <a href="#audit" onclick="navigateToTab('audit')">Audit</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
